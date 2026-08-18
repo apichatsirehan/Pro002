@@ -1,0 +1,253 @@
+/* ล้างค่าเริ่มต้น (Reset Styles) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Prompt', sans-serif;
+    background-color: #fafafa;
+    color: #1f2937;
+    line-height: 1.6;
+}
+
+/* 1. Header & Profile (Hero Section) */
+.hero-section {
+    background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%);
+    color: white;
+    padding: 4rem 1rem;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(220, 38, 38, 0.15);
+}
+
+.hero-container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.profile-img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid rgba(255, 255, 255, 0.3);
+    margin-bottom: 1.5rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+}
+
+.hero-section h1 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    font-weight: 300;
+}
+
+/* Layout หลัก */
+.content-wrapper {
+    max-width: 1100px;
+    margin: 3rem auto;
+    padding: 0 1.5rem;
+}
+
+/* กล่องเนื้อหาทั่วไป */
+.main-card {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 16px;
+    margin-bottom: 3rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+}
+
+h2 {
+    color: #1f2937;
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+.icon-gap {
+    margin-right: 10px;
+    color: #dc2626;
+}
+
+/* 2. ส่วนของ Progress Bar (Skills) */
+.skills-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.skill-info {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+    color: #4b5563;
+}
+
+.progress-bar {
+    background-color: #fee2e2;
+    height: 12px;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.progress {
+    background: linear-gradient(90deg, #ef4444 0%, #b91c1c 100%);
+    height: 100%;
+    border-radius: 999px;
+    transition: width 1s ease-in-out;
+}
+
+/* 3. ส่วนของ Card Layout (Portfolio) */
+.section-title {
+    margin-bottom: 1.5rem;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.portfolio-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 25px -5px rgba(220, 38, 38, 0.1);
+}
+
+.portfolio-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 1.5rem;
+}
+
+.card-content h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+    color: #111827;
+}
+
+.card-content p {
+    color: #6b7280;
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+}
+
+.btn-view {
+    display: inline-block;
+    background: #fef2f2;
+    color: #dc2626;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.5rem 1.2rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    transition: background 0.2s, color 0.2s;
+}
+
+.btn-view:hover {
+    background: #dc2626;
+    color: white;
+}
+
+/* 4. ส่วนของ Contact & Social Icons */
+.text-center {
+    text-align: center;
+}
+
+.text-center p {
+    color: #6b7280;
+    margin-bottom: 2rem;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    color: white;
+    font-size: 1.6rem;
+    text-decoration: none;
+    transition: transform 0.3s ease, filter 0.2s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.social-icon:hover {
+    transform: scale(1.15) rotate(5deg);
+}
+
+/* สีเฉพาะของแต่ละปุ่ม Social */
+.facebook { background-color: #1877f2; }
+.line { background-color: #06c755; }
+.email { background-color: #dc2626; }
+
+/* Footer */
+footer {
+    background-color: #18181b;
+    color: #a1a1aa;
+    text-align: center;
+    padding: 2rem 1rem;
+    margin-top: 4rem;
+    font-size: 0.9rem;
+}
+
+/* 5. Responsive Design (สำหรับหน้าจอมือถือ) */
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 3rem 1rem;
+    }
+
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+
+    .subtitle {
+        font-size: 1rem;
+    }
+
+    .content-wrapper {
+        margin: 1.5rem auto;
+    }
+
+    .main-card {
+        padding: 1.5rem;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .social-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 1.3rem;
+    }
+}
